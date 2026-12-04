@@ -41,6 +41,11 @@ The two are separate apps: you can install both, and each keeps its own rides an
 - **Intervals.icu workouts** keep heart rate (bpm) and cadence targets, cool-downs that go down, and the coach's notes (spoken with the voice on).
 - **Fixed:** one tap on Start could pause the ride straight away, so nothing was recorded.
 
+<p>
+<img src="docs/img/gps-back.jpg" width="230" alt="Ride screen after a GPS gap: the banner says GPS BACK · +0.9 KM (ROUTE), and the distance carries on as if GPS had never gone">&nbsp;
+<img src="docs/img/workout-ride-day.jpg" width="230" alt="Ride screen during an Intervals.icu workout: step 1 of 8, the coach's note Easy spin, relax your shoulders, the time left, the heart-rate target 100–106 bpm and the next step">
+</p>
+
 From 0.20.0 "Ponsonby":
 
 - **Estimated power in uploads:** no power meter? *Ride options → After a ride → Add estimated power to uploads* (off by default) sends Cyclone's estimate to Strava and Intervals.icu. Your ride on the phone keeps sensor data only.
