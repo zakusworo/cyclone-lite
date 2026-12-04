@@ -1,18 +1,19 @@
 {
   "latest": {
-    "versionCode": 40,
-    "versionName": "0.20.0",
-    "codename": "Ponsonby",
+    "versionCode": 41,
+    "versionName": "0.21.0",
+    "codename": "Emily",
     "minSdk": 23,
-    "date": "2026-11-26",
-    "apk": "https://github.com/zakusworo/cyclone-lite/releases/download/v0.20.0/cyclone-lite.apk",
-    "size": 6743242,
-    "sha256": "44078cb922ed735fc0d4b7d3c1905891942e15fe815cc8954799d73c37b8b6c8",
+    "date": "2026-12-04",
+    "apk": "https://github.com/zakusworo/cyclone-lite/releases/download/v0.21.0/cyclone-lite.apk",
+    "size": 6758997,
+    "sha256": "d03fd5795972351f7c0d2d1432d22763549cba50b509987459216ae27e565370",
     "notes": [
-      "New: estimated power in uploads for rides without a power meter. Ride options -> After a ride -> Add estimated power to uploads (off by default). The ride on your phone keeps sensor data only.",
-      "Fixed: a map downloaded with 'Download in Cyclone instead' shows under 'On this phone' straight away; city maps show their name on first open.",
-      "Fixed: a second map download could wait forever; Android's daily download limit now keeps the part already downloaded and says Try again.",
-      "Fixed: the live segment colour stayed after leaving a segment."
+      "New: GPS lost mid-ride? The timer keeps going, and when GPS is back the way in between is filled in (along your route, by road, or a straight line), so distance and the saved track stay whole.",
+      "New: 'Ride is paused' alarm when you ride on with the ride paused (over 9 km/h for 20 s).",
+      "New: Intervals.icu workouts keep heart rate (bpm) and cadence targets, ramp direction (cool-downs go down) and the coach's notes (spoken with the voice on); off-target heart rate, power and cadence are called out.",
+      "New: .zwo workouts read cadence targets and text notes; cool-downs always go down.",
+      "Fixed: one tap on Start could pause the ride in the same second, so nothing was recorded. A second Start/Pause within 1.5 s is ignored."
     ]
   },
   "messages": [

@@ -7,6 +7,20 @@ version as a notification.
 Version numbers follow the Cyclone version a release is built from (Lite 0.14.4 = Cyclone 0.14.4); the last
 number goes up for Lite's own fixes.
 
+## 0.21.0 · 2026-12-04 · Emily
+
+Safer recording, a GPS-loss failsafe and full Intervals.icu workout targets.
+
+**New**
+- **GPS lost mid-ride? The ride keeps going.** The timer keeps running (and a wheel sensor keeps the distance). When GPS comes back, Cyclone works out the way you rode in between: along your route if you follow one, else by road with the built-in router on the offline routing data, else a straight line with a detour allowance. The distance is added straight away, and the saved ride gets positions across the gap, so Strava draws one continuous ride.
+- **"Ride is paused" alarm:** paused by hand but riding (over 9 km/h for 20 s)? Cyclone sounds an alarm, vibrates, says "Ride is paused" (with the voice on) and wakes the screen, every minute until you resume.
+- **Workouts from Intervals.icu keep every target:** heart rate targets in bpm (ramps go the right way, so a cool-down goes down), cadence targets, and the coach's notes for each step (spoken with the voice on). Heart rate, power and cadence held off target are called out (*Options → zone alerts*).
+- **.zwo workouts:** cadence targets and text notes are read; a cool-down always goes down.
+- No GPS and no wheel sensor, and the phone has not moved for a minute: the ride auto-pauses (it resumes when you move).
+
+**Fixed**
+- One tap on Start could count twice and pause the ride in the same second, so it recorded nothing. A second Start/Pause within 1.5 s is now ignored.
+
 ## 0.20.0 · 2026-11-26 · Ponsonby
 
 Estimated power for Strava and Intervals.icu, plus fixes.

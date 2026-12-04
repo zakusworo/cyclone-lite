@@ -34,7 +34,14 @@ Both are the same bike computer. Pick by your phone's Android version (Settings 
 
 The two are separate apps: you can install both, and each keeps its own rides and settings.
 
-## What's new in Lite 0.20.0 "Ponsonby"
+## What's new in Lite 0.21.0 "Emily"
+
+- **GPS lost? The ride keeps going.** When GPS is back, the way in between is filled in (along your route, by road, or a straight line), so distance and the saved track stay whole.
+- **"Ride is paused" alarm** when you ride on with the ride paused.
+- **Intervals.icu workouts** keep heart rate (bpm) and cadence targets, cool-downs that go down, and the coach's notes (spoken with the voice on).
+- **Fixed:** one tap on Start could pause the ride straight away, so nothing was recorded.
+
+From 0.20.0 "Ponsonby":
 
 - **Estimated power in uploads:** no power meter? *Ride options → After a ride → Add estimated power to uploads* (off by default) sends Cyclone's estimate to Strava and Intervals.icu. Your ride on the phone keeps sensor data only.
 - **Fixed:** new maps show under *On this phone* straight away; a second map download no longer waits forever; the live segment colour clears when you leave a segment.
