@@ -7,6 +7,19 @@ version as a notification.
 Version numbers follow the Cyclone version a release is built from (Lite 0.14.4 = Cyclone 0.14.4); the last
 number goes up for Lite's own fixes.
 
+## 0.21.1 · 2026-12-14 · Mayoral
+
+Climbing during the ride now matches the upload, cleaner ride files and problem reports that no longer go missing.
+
+**Fixed**
+- **Climbing read far too high on phones without a barometer.** GPS height wanders by 10 m or more even on flat road: one 75 km ride showed 1149 m climbed during the ride and 485 m after the upload. Cyclone now counts climbing from GPS height smoothed over a minute, so the number you see while riding is much closer to the final one. Phones with a barometer are not affected.
+- **The share card shows the final climbing figure.** When you are online it adds the terrain heights first (as the ride summary and *Strava (web)* already did), so the card and the upload agree.
+- Ride files that got terrain heights, a filled GPS gap or estimated power could carry the old GPS height as a second value in the altitude and speed fields. They are now written cleanly.
+- **Problem reports:** if you tapped *Send* twice (for example after closing the share sheet), the second report came out empty. Every report now includes the problems from the last 3 days again, so nothing is lost.
+
+**Changed**
+- Routes from a Google Maps link planned for a motorbike or car: Cyclone now says that its bike route can use different roads than Google's. To keep a road, drag the route onto it in Google Maps and share the link again.
+
 ## 0.21.0 · 2026-12-04 · Emily
 
 Safer recording, a GPS-loss failsafe and full Intervals.icu workout targets.
