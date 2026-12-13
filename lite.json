@@ -1,19 +1,19 @@
 {
   "latest": {
-    "versionCode": 41,
-    "versionName": "0.21.0",
-    "codename": "Emily",
+    "versionCode": 42,
+    "versionName": "0.21.1",
+    "codename": "Mayoral",
     "minSdk": 23,
-    "date": "2026-12-04",
-    "apk": "https://github.com/zakusworo/cyclone-lite/releases/download/v0.21.0/cyclone-lite.apk",
-    "size": 6758997,
-    "sha256": "d03fd5795972351f7c0d2d1432d22763549cba50b509987459216ae27e565370",
+    "date": "2026-12-14",
+    "apk": "https://github.com/zakusworo/cyclone-lite/releases/download/v0.21.1/cyclone-lite.apk",
+    "size": 6760315,
+    "sha256": "b6134a53c1537bc3fc5a64ca35cb280909171b83c4e6533ad64507896bd254a2",
     "notes": [
-      "New: GPS lost mid-ride? The timer keeps going, and when GPS is back the way in between is filled in (along your route, by road, or a straight line), so distance and the saved track stay whole.",
-      "New: 'Ride is paused' alarm when you ride on with the ride paused (over 9 km/h for 20 s).",
-      "New: Intervals.icu workouts keep heart rate (bpm) and cadence targets, ramp direction (cool-downs go down) and the coach's notes (spoken with the voice on); off-target heart rate, power and cadence are called out.",
-      "New: .zwo workouts read cadence targets and text notes; cool-downs always go down.",
-      "Fixed: one tap on Start could pause the ride in the same second, so nothing was recorded. A second Start/Pause within 1.5 s is ignored."
+      "Fixed: climbing read far too high on phones without a barometer while riding (one 75 km ride: 1149 m live, 485 m after upload). It now counts GPS height smoothed over a minute, much closer to the final figure.",
+      "Fixed: the share card shows the final climbing figure (terrain heights are added first when online), so card and upload agree.",
+      "Fixed: ride files that got terrain heights, a filled GPS gap or estimated power carried the old GPS height as a second value; they are written cleanly now.",
+      "Fixed: a second 'Send problem report' came out empty if the first share was closed; each report now includes the problems of the last 3 days again.",
+      "Changed: Google Maps links planned for a motorbike or car say that Cyclone's bike route can use different roads; drag the route onto a road in Google Maps and share again to keep it."
     ]
   },
   "messages": [

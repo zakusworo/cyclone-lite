@@ -34,7 +34,14 @@ Both are the same bike computer. Pick by your phone's Android version (Settings 
 
 The two are separate apps: you can install both, and each keeps its own rides and settings.
 
-## What's new in Lite 0.21.0 "Emily"
+## What's new in Lite 0.21.1 "Mayoral"
+
+- **Climbing while you ride is closer to the final figure** on phones without a barometer (one 75 km ride read 1149 m live and 485 m after the upload; GPS height is now smoothed over a minute). The share card also shows the final figure.
+- **Cleaner ride files** after terrain heights, a filled GPS gap or estimated power are added.
+- **Problem reports** no longer go out empty when you tap *Send* twice.
+- **Google Maps links** planned for a motorbike or car now say that Cyclone's bike route can use different roads.
+
+From 0.21.0 "Emily":
 
 - **GPS lost? The ride keeps going.** When GPS is back, the way in between is filled in (along your route, by road, or a straight line), so distance and the saved track stay whole.
 - **"Ride is paused" alarm** when you ride on with the ride paused.
