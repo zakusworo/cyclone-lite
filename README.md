@@ -34,7 +34,12 @@ Both are the same bike computer. Pick by your phone's Android version (Settings 
 
 The two are separate apps: you can install both, and each keeps its own rides and settings.
 
-## What's new in Lite 0.21.1 "Mayoral"
+## What's new in Lite 0.21.2 "Lorne"
+
+- **Fixed: climbing read far too low on slow climbs** on phones without a barometer (found after a rider reported 160 m on a ride from 696 m up to 1007 m). Metres climbed are no longer lost when you slow down or stop.
+- **Pushing the bike uphill counts too:** on those phones altitude and climbing now follow you from about 3 km/h.
+
+From 0.21.1 "Mayoral":
 
 - **Climbing while you ride is closer to the final figure** on phones without a barometer (one 75 km ride read 1149 m live and 485 m after the upload; GPS height is now smoothed over a minute). The share card also shows the final figure.
 - **Cleaner ride files** after terrain heights, a filled GPS gap or estimated power are added.

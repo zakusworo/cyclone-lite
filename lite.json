@@ -1,19 +1,16 @@
 {
   "latest": {
-    "versionCode": 42,
-    "versionName": "0.21.1",
-    "codename": "Mayoral",
+    "versionCode": 43,
+    "versionName": "0.21.2",
+    "codename": "Lorne",
     "minSdk": 23,
-    "date": "2026-12-14",
-    "apk": "https://github.com/zakusworo/cyclone-lite/releases/download/v0.21.1/cyclone-lite.apk",
-    "size": 6760315,
-    "sha256": "b6134a53c1537bc3fc5a64ca35cb280909171b83c4e6533ad64507896bd254a2",
+    "date": "2026-12-17",
+    "apk": "https://github.com/zakusworo/cyclone-lite/releases/download/v0.21.2/cyclone-lite.apk",
+    "size": 6760200,
+    "sha256": "91ff27f6727bc34abe79bae4be807f0220a18d56eb8b4400459e9a1aae4f4ac8",
     "notes": [
-      "Fixed: climbing read far too high on phones without a barometer while riding (one 75 km ride: 1149 m live, 485 m after upload). It now counts GPS height smoothed over a minute, much closer to the final figure.",
-      "Fixed: the share card shows the final climbing figure (terrain heights are added first when online), so card and upload agree.",
-      "Fixed: ride files that got terrain heights, a filled GPS gap or estimated power carried the old GPS height as a second value; they are written cleanly now.",
-      "Fixed: a second 'Send problem report' came out empty if the first share was closed; each report now includes the problems of the last 3 days again.",
-      "Changed: Google Maps links planned for a motorbike or car say that Cyclone's bike route can use different roads; drag the route onto a road in Google Maps and share again to keep it."
+      "Fixed: climbing read far too low on slow climbs on phones without a barometer (found after a rider reported 160 m on a ride from 696 m up to 1007 m). Metres climbed are no longer lost when you slow down or stop.",
+      "Fixed: on those phones, altitude and climbing now also follow you while you push the bike uphill, from about 3 km/h (before: 5.4 km/h)."
     ]
   },
   "messages": [
